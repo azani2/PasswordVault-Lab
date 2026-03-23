@@ -1,0 +1,4 @@
+To start the server: type start.
+To shut it down: type shutdown.
+To exit the controller: exit controller.
+NOTE: There is a problem with releasing the server port on shutdown, so please don't turn it off and on again.

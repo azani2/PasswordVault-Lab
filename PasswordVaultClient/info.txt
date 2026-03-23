@@ -1,0 +1,19 @@
+Before logging in or registering, all other commands are invalid.
+To login : login
+        a prompt will then ask for yur username and password
+To register : register
+        same thing
+To exit the login/register prompt : exit-prompt
+After logging in or registering, using "login" and "register" again will become invalid commands.
+Available commands:
+        passw <site> <site user id> <password> : Adds <password> for <site> user profile registered with <site user id>
+                                                 <site user id> can be anything
+                                                 <password> can not be anything, please stick to letters and numbers
+        list : Displays all passwords for this user, their site and site user Id
+        list-compromised : Displays all compromised passwords
+        check <site> <site user id> : If you have logged a password for this site and account, checks if it is compromised
+        check-ex <site> <site user id> : same thing, also displays information about
+                                                   - how many times password has been revealed in a data breach
+                                                   - exposure frequency
+        get-psw <site> <site user id>
+        exit
